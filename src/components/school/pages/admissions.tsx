@@ -100,7 +100,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
                   size="lg"
                   disabled={!admissions.onlineApplicationsOpen}
                   onClick={() => { setTrackNumber(undefined); setView('apply') }}
-                  className="text-base font-bold text-white shadow-md transition-transform hover:scale-[1.02]"
+                  className="text-base font-bold text-white shadow-md transition-all hover:scale-[1.02]"
                   style={{ backgroundColor: theme.primary }}
                 >
                   <MonitorSmartphone className="mr-2 h-5 w-5" aria-hidden="true" />

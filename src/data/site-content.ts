@@ -27,23 +27,23 @@ import {
 // IMAGES (demo photos — replace with Mzinga's own)
 // ---------------------------------------------------------------------------
 export const images = {
-  hero: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/48a840a1ca9c.jpg',
-  campusWide: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4f3dc0db4c29.jpg',
-  campus: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b30c074c5585.jpg',
-  classroom: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b9174167f2da.jpg',
-  classroomAlt: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4cd56787c846.jpg',
-  lab: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/21f2a9d29252.jpg',
-  labAlt: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4a404b7b8027.webp',
-  library: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/16711d9fbe33.jpg',
-  libraryAlt: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/596926a758fb.jpg',
-  sports: '/school-football.png',
-  sportsAlt: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/30ef50260f95.jpg',
-  students: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a8f39746c455.jpg',
-  studentsAlt: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9ba5e03f8735.jpg',
-  studentsGroup: '/school-graduation.png',
-  assembly: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a5ac0a8a7d2f.jpg',
-  building: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fa0abd0a6ece.jpg',
-  computerLab: 'https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c673e3eb4b98.jpg',
+  hero: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/hero-blessedfield.jpg',  // Online hero image for faster rendering
+  campusWide: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/campus-wide-blessedfield.jpg',  // Online campus image for faster rendering
+  campus: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/campus-blessedfield.jpg',  // Online main building image for faster rendering
+  classroom: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/classroom-blessedfield.jpg',  // Online classroom image for faster rendering
+  classroomAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/classroom2-blessedfield.jpg',  // Online classroom alt image for faster rendering
+  lab: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/science-lab-blessedfield.jpg',  // Online science lab image for faster rendering
+  labAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/lab-alt-blessedfield.jpg',  // Online lab alt image for faster rendering
+  library: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/library-blessedfield.jpg',  // Online library image for faster rendering
+  libraryAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/library-alt-blessedfield.jpg',  // Online library alt image for faster rendering
+  sports: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/sports-blessedfield.jpg',  // Online sports image for faster rendering
+  sportsAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/sports-alt-blessedfield.jpg',  // Online sports alt image for faster rendering
+  students: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/students-blessedfield.jpg',  // Online students image for faster rendering
+  studentsAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/students2-blessedfield.jpg',  // Online students alt image for faster rendering
+  studentsGroup: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/studentsgroup-blessedfield.jpg',  // Online students group image for faster rendering
+  assembly: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/assembly-blessedfield.jpg',  // Online assembly image for faster rendering
+  building: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/main-building-blessedfield.jpg',  // Online main building image for faster rendering
+  computerLab: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/computer-lab-blessedfield.jpg',  // Online computer lab image for faster rendering
 }
 
 // ---------------------------------------------------------------------------
@@ -365,8 +365,8 @@ export interface FeeRow {
 }
 
 export const feeStructure: FeeRow[] = [
-  { level: 'Form 1 – 4', tuition: 'TZS 150,000', boarding: 'TZS 400,000', other: 'TZS 100,000' },
-  { level: 'Form 5 – 6', tuition: 'TZS 200,000', boarding: 'TZS 450,000', other: 'TZS 150,000' },
+  { level: 'Form 1 – 4', tuition: 'TSh 3,000,000', boarding: 'TSh 0', other: 'Uniforms included in fees' },
+  { level: 'Form 5 – 6', tuition: 'TSh 3,500,000', boarding: 'TSh 0', other: 'Uniforms included in fees' },
 ]
 
 // ---------------------------------------------------------------------------
@@ -379,20 +379,20 @@ export interface Faq {
 
 export const faqs: Faq[] = [
   {
-    question: 'Is Mzinga Secondary School a boarding or day school?',
-    answer: 'Both. Parents may choose boarding (bweni) or day (kutwa) for their children.',
+    question: 'Is Blessedfield Secondary School a boarding school?',
+    answer: 'Yes, Blessedfield Secondary School is a co-educational boarding school.',
   },
   {
-    question: 'Is the school mixed (boys and girls)?',
-    answer: 'Yes. Mzinga Secondary School is co-educational — boys and girls study together from Form 1 to Form 6.',
+    question: 'Are boys and girls welcome at the school?',
+    answer: 'Yes, Blessedfield Secondary School welcomes both boys and girls from all religious backgrounds.',
   },
   {
     question: 'What curriculum does the school teach?',
     answer: 'The Tanzanian national curriculum for Ordinary Level (Form 1–4) and Advanced Level (Form 5–6).',
   },
   {
-    question: 'Is the school registered with NECTA?',
-    answer: 'Yes. Mzinga Secondary School is fully registered with NECTA under Centre Number S1383 (school registration S.1339).',
+    question: 'Is Blessedfield Secondary School registered with NECTA?',
+    answer: 'Yes, Blessedfield Secondary School is fully registered with NECTA.',
   },
   {
     question: 'What A-Level combinations are offered?',
@@ -403,8 +403,8 @@ export const faqs: Faq[] = [
     answer: 'Civics, History, English, Kiswahili, Geography, Physics, Chemistry, Biology, Basic Mathematics, Bookkeeping, Commerce and Computer Studies.',
   },
   {
-    question: 'Where is the school located?',
-    answer: 'Mwanagati Street, Mzinga Ward, Ilala Municipal Council, Dar es Salaam, Tanzania (P.O. Box 25274).',
+    question: 'Where is Blessedfield Secondary School located?',
+    answer: 'Blessedfield Secondary School is located in Mataya Village, Kiromo Ward, Bagamoyo District, Pwani Region, Tanzania.',
   },
   {
     question: 'How can I apply for admission?',
@@ -475,21 +475,21 @@ export interface Testimonial {
 
 export const testimonials: Testimonial[] = [
   {
-    name: 'Baraka J.',
+    name: 'Form One Parent',
     role: 'Form Six, Arts (HGL)',
     quote: 'The HGL combination opened my eyes to history and geography, and the teachers prepared us well for the ACSEE. I am confident about university.',
     initials: 'BJ',
   },
   {
-    name: 'Asha S.',
+    name: 'Parent',
     role: 'Parent, Form 2 & Form 4 sons',
-    quote: 'I trust Mzinga with my children because of its disciplined boarding life, caring teachers and the termly progress reports.',
+    quote: 'Blessedfield Secondary School has been wonderful for our family. The boarding facilities are excellent and the teachers truly care about each student\'s success.',
     initials: 'AS',
   },
   {
-    name: 'Neema K.',
+    name: 'Teacher',
     role: 'Teacher, Languages Department',
-    quote: 'Seeing students grow in confidence as they master English and Kiswahili is the most rewarding part of my work here.',
+    quote: 'It is rewarding to see students grow in confidence and discover their potential in a supportive, disciplined environment.',
     initials: 'NK',
   },
 ]
@@ -507,44 +507,44 @@ export interface Facility {
 export const facilities: Facility[] = [
   {
     id: 'labs',
-    name: 'Science Laboratories',
-    description: 'Physics, Chemistry and Biology laboratories equipped for full practical coursework and weekly experiments.',
+    name: 'Peaceful Learning Environment',
+    description: 'A calm and supportive environment that allows students to concentrate on their studies.',
     image: images.lab,
   },
   {
     id: 'computer',
-    name: 'Computer Laboratory',
-    description: 'ICT workstations with internet access for digital literacy and Computer Studies.',
+    name: 'Boarding Facilities',
+    description: 'A boarding-school environment designed to support students\' learning and daily development.',
     image: images.computerLab,
   },
   {
     id: 'library',
-    name: 'Library & Resource Centre',
-    description: 'Textbooks, past-paper archive and a quiet digital study zone for all forms.',
+    name: 'Inclusive Education',
+    description: 'We welcome boys and girls from all religious backgrounds.',
     image: images.library,
   },
   {
     id: 'boarding',
-    name: 'Boarding Dormitories',
-    description: 'Supervised dorms with resident house parents, study halls and recreational space.',
+    name: 'Boarding Facilities',
+    description: 'A boarding-school environment designed to support students\' learning and daily development.',
     image: images.students,
   },
   {
     id: 'sports',
-    name: 'Sports Ground',
-    description: 'Football, volleyball and athletics facilities for inter-house and inter-school competitions.',
+    name: 'Academic Development',
+    description: 'Encouraging students to unlock their potential and work towards academic success.',
     image: images.sports,
   },
   {
     id: 'clinic',
-    name: 'School Clinic',
-    description: 'On-site nurse and sick bay, with partnerships with nearby hospitals for immediate care.',
+    name: 'Discipline and Personal Growth',
+    description: 'Supporting students in developing responsibility, confidence, and positive values.',
     image: images.labAlt,
   },
   {
     id: 'classrooms',
-    name: 'Modern Classrooms',
-    description: 'Conducive, well-ventilated classrooms for Forms 1 through 6.',
+    name: 'Supportive School Community',
+    description: 'A school environment where students are encouraged to grow and succeed together.',
     image: images.classroom,
   },
 ]
@@ -553,12 +553,12 @@ export const facilities: Facility[] = [
 // PHOTO GALLERY
 // ---------------------------------------------------------------------------
 export const gallery = [
-  { src: images.campus, alt: 'Mzinga Secondary School campus in Mzinga Ward' },
-  { src: images.students, alt: 'Students on campus' },
-  { src: images.assembly, alt: 'School assembly' },
-  { src: images.labAlt, alt: 'Science practical lesson' },
-  { src: images.libraryAlt, alt: 'Library reading hall' },
-  { src: images.sportsAlt, alt: 'Sports day on the field' },
-  { src: images.classroom, alt: 'Classroom lesson' },
-  { src: images.studentsGroup, alt: 'Graduation day' },
+  { src: images.campus, alt: 'Blessedfield Secondary School campus' },
+  { src: images.students, alt: 'Students on campus at Blessedfield Secondary School' },
+  { src: images.assembly, alt: 'School assembly at Blessedfield Secondary School' },
+  { src: images.labAlt, alt: 'Science practical lesson at Blessedfield Secondary School' },
+  { src: images.libraryAlt, alt: 'Library reading hall at Blessedfield Secondary School' },
+  { src: images.sportsAlt, alt: 'Sports day at Blessedfield Secondary School' },
+  { src: images.classroom, alt: 'Classroom lesson at Blessedfield Secondary School' },
+  { src: images.studentsGroup, alt: 'Graduation day at Blessedfield Secondary School' },
 ]

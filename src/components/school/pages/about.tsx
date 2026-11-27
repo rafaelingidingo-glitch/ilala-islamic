@@ -136,7 +136,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
             {values.map((v) => (
               <Card
                 key={v.title}
-                className="border-0 shadow-md transition-transform hover:-translate-y-1"
+                className="border-0 shadow-md transition-all hover:-translate-y-1"
               >
                 <CardContent className="p-6">
                   <v.icon

@@ -43,17 +43,17 @@ export const schoolConfig = {
   // 1. SCHOOL IDENTITY
   // ---------------------------------------------------------------------------
   identity: {
-    name: 'Mzinga Secondary School',
-    shortName: 'Mzinga High',
-    initials: 'MHS',
-    motto: 'Knowledge • Care • Excellence',
+    name: 'Blessedfield Secondary School',
+    shortName: 'Blessedfield',
+    initials: 'BFS',
+    motto: 'Education For Success — Unlocking Potential, Together.',
     tagline:
-      'A strong foundation today, a brighter future tomorrow — quality O-Level (Form 1–4) and A-Level (Form 5–6, Arts) education in Mzinga Ward, Ilala, Dar es Salaam.',
-    established: 2004,
+      'Welcome to Blessedfield Secondary School — a co-educational boarding school dedicated to nurturing students\' academic excellence, discipline, confidence, and personal development.',
+    established: 2010,
     type:
-      'Private Co-Educational Day & Boarding School — Ordinary Level (Forms 1–4) and Advanced Level (Forms 5–6)',
+      'Co-Educational Boarding Secondary School — Forms 1–6, welcoming students from all religious backgrounds.',
     description:
-      'Mzinga Secondary School (also known as Mzinga High School) is a private, non-government co-educational school in the Mzinga ward of Ilala Municipal Council, Dar es Salaam, Tanzania. It welcomes both boys and girls as day and boarding students. The school has offered O-Level studies since 2004 and A-Level Arts combinations — HGL, HKL, HGE and HGK — since 2009. Fully registered with NECTA under Centre Number S1383 (school registration S.1339). O-Level subjects include Civics, History, English, Kiswahili, Geography, Physics, Chemistry, Biology, Basic Mathematics, Bookkeeping, Commerce and Computer Studies.',
+      'Blessedfield Secondary School is a co-educational boarding school located in Mataya Village, Kiromo Ward, Bagamoyo District, Pwani Region, Tanzania. We welcome both boys and girls from all religious backgrounds. Our mission is to provide a peaceful, supportive, and disciplined learning environment where every student can discover their potential and prepare for a successful future.',
   },
 
   // ---------------------------------------------------------------------------
@@ -61,33 +61,33 @@ export const schoolConfig = {
   //  charcoal and silver. Change these hex values and the entire site re-colors.
   // ---------------------------------------------------------------------------
   theme: {
-    primary: '#bd7a36', // main brand gold (buttons, links, highlights)
-    primaryDark: '#9a5f26', // darker gold (hover states, heading accents)
-    navy: '#3b3b3b', // charcoal (top bar, footer, hero overlay)
-    tint: '#fdf9f1', // very light cream (section backgrounds)
-    tintStrong: '#f7e8c9', // light gold (badges, chips, borders)
-    ring: '#e2c58e', // focus ring gold
-    accent: '#bd7a36', // gold accent (gradient details)
+    primary: '#1455A0', // main brand blue (buttons, links, highlights)
+    primaryDark: '#0B2345', // darker blue (hover states, heading accents)
+    navy: '#0B2345', // deep navy (top bar, footer, hero overlay)
+    tint: '#EAF3FC', // very light blue (section backgrounds)
+    tintStrong: '#F0F8FF', // lighter blue (badges, chips, borders)
+    ring: '#3478C7', // focus ring blue
+    accent: '#3478C7', // accent blue (gradient details)
   },
 
   // ---------------------------------------------------------------------------
   // 3. CONTACT INFORMATION
   // ---------------------------------------------------------------------------
   contact: {
-    address: 'Mwanagati Street, Mzinga Ward',
-    city: 'Ilala Municipal Council, Dar es Salaam, Tanzania',
-    postal: 'P.O. Box 25274, Dar es Salaam',
-    phone: '+255 787 044 423',
-    phoneAlt: '+255 766 795 190 / +255 713 329 683',
-    whatsapp: '+255 787 044 423',
-    email: 'admissions@mzingahighschool.ac.tz', // TODO: confirm the school's published email address before deploy
-    admissionsEmail: 'admissions@mzingahighschool.ac.tz', // TODO: confirm before deploy
-    officeHours: 'Monday – Friday: 7:30 AM – 4:30 PM',
-    officeHoursWeekend: 'Saturday: 8:00 AM – 12:00 PM (Closed Sunday)',
+    address: 'Mataya Village',
+    city: 'Kiromo Ward',
+    postal: 'Bagamoyo District',
+    phone: '+255 670 889 962',
+    phoneAlt: '',
+    whatsapp: '255670889962',
+    email: 'admissions@blessedfield-secondary.co.tz',
+    admissionsEmail: 'admissions@blessedfield-secondary.co.tz',
+    officeHours: 'Monday – Saturday: 2:00 AM – 10:00 AM',
+    officeHoursWeekend: 'Sunday: Closed',
     mapUrl:
-      'https://maps.google.com/?q=Mzinga+Ward+Mwanagati+Kitunda+Ilala+Dar+es+Salaam+Tanzania',
+      'https://maps.google.com/?q=Mataya+Village+Kiromo+Ward+Bagamoyo+District+Pwani+Region+Tanzania',
     social: {
-      instagram: 'https://www.instagram.com/mzingaschools',
+      instagram: 'https://www.instagram.com/blessedfield_secondary_school/',
     } as Record<string, string>,
   },
 
@@ -95,11 +95,11 @@ export const schoolConfig = {
   // 4. HEADLINE STATS (home page stat band)
   // ---------------------------------------------------------------------------
   stats: [
-    { value: 'S1383', label: 'NECTA Centre Number' },
-    { value: 'Form 1 → Form 6', label: 'O-Level & A-Level' },
-    { value: 'HGL • HKL • HGE • HGK', label: 'A-Level Arts Combinations' },
-    { value: 'Day & Boarding', label: 'Study Options' },
-    { value: 'Co-Education', label: 'Boys & Girls' },
+    { value: 'Forms 1–6', label: 'Secondary Forms' },
+    { value: 'Co-Educational', label: 'Boys & Girls Welcome' },
+    { value: 'Boarding', label: 'Boarding Available' },
+    
+    
   ] as StatItem[],
 
   // ---------------------------------------------------------------------------
@@ -134,7 +134,7 @@ export const schoolConfig = {
     /** Classes open for online application (Select options in the form). */
     classesOffered: ['Form 1', 'Form 2', 'Form 3', 'Form 4', 'Form 5', 'Form 6'],
     /** Reference-number prefix, e.g. `MHS-2026-0001`. */
-    referencePrefix: 'MHS',
+    referencePrefix: 'BFS',
   },
 
   // ---------------------------------------------------------------------------
@@ -145,11 +145,11 @@ export const schoolConfig = {
   // ---------------------------------------------------------------------------
   admin: {
     /** Login password for the admin panel. */
-    password: 'admin123', // TODO: change before deploying for a real school
+    password: 'blessedfield123', // TODO: change before deploying for a real school
     /** Secret used to sign session cookies — set a long random string. */
-    secret: 'mzinga-secondary-template-secret-change-me-in-production',
+    secret: 'blessedfield-secondary-template-change-me-in-production',
     /** Display name shown in the admin top bar. */
-    label: 'Mzinga Schools Website Administrator',
+    label: 'Blessedfield Secondary School Administrator',
   },
 }
 

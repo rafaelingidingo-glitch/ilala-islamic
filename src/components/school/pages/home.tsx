@@ -58,17 +58,21 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-36">
           <div className="max-w-2xl">
             <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Welcome to {identity.shortName} Secondary School
+              BUILDING BRIGHT FUTURES THROUGH QUALITY EDUCATION.
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-white/85 sm:text-xl">
-              {identity.tagline}. We nurture Knowledge, Character and Excellence in every
-              student — from Form 1 through Form 6 — on a modern, friendly campus.
+              "Welcome to Blessedfield Secondary School — a co-educational boarding school dedicated to nurturing students\' academic excellence, discipline, confidence, and personal development."
             </p>
+            <p className="text-2xl font-bold text-white tracking-tight">TSh 3,000,000 / YEAR</p>
+            <ul className="mt-4 text-sm text-white/75">
+              <li>School fees are paid in FOUR instalments.</li>
+              <li>School uniforms are INCLUDED in the stated school fees.</li>
+            </ul>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button
                 size="lg"
                 onClick={() => onNavigate('admissions')}
-                className="h-12 px-7 text-[15px] font-semibold text-white shadow-lg transition-transform hover:scale-[1.03]"
+                className="h-12 px-7 text-[15px] font-semibold text-white shadow-lg transition-all hover:scale-[1.03]"
                 style={{ backgroundColor: theme.primary }}
               >
                 Apply for Admission
@@ -98,19 +102,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
 
-      {/* ============ STATS BAND ============ */}
-      <section style={{ backgroundColor: theme.tint }} aria-label="School statistics">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-10 sm:px-6 lg:grid-cols-4 lg:px-8">
-          {stats.map((stat) => (
-            <div key={stat.label} className="text-center">
-              <p className="text-3xl font-extrabold sm:text-4xl" style={{ color: theme.primary }}>
-                {stat.value}
-              </p>
-              <p className="mt-1 text-sm font-medium text-slate-600">{stat.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      
 
       {/* ============ WELCOME ============ */}
       <section className="py-20">
