@@ -82,7 +82,7 @@ export const schoolConfig = {
     whatsapp: '255670889962',
     email: 'admissions@blessedfield-secondary.co.tz',
     admissionsEmail: 'admissions@blessedfield-secondary.co.tz',
-    officeHours: 'Monday – Saturday: 2:00 AM – 10:00 AM',
+    officeHours: 'Monday – Friday: 8:00 AM – 4:30 PM, Sat: 8:00 AM – 1:00 PM',
     officeHoursWeekend: 'Sunday: Closed',
     mapUrl:
       'https://maps.google.com/?q=Mataya+Village+Kiromo+Ward+Bagamoyo+District+Pwani+Region+Tanzania',

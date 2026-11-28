@@ -38,19 +38,21 @@ export function Logo({
   const { identity } = schoolConfig
   return (
     <button
+      type="button"
       onClick={onClick}
-      className="rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      className="group flex items-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 cursor-pointer transition-transform duration-200 hover:scale-105 active:scale-95"
       aria-label={`Go to home — ${identity.name}`}
     >
-      {/* School crest only — swap `/logo.jpg` in `public/` to change it. */}
       <img
         src="/logo.jpg"
         alt={`${identity.name} logo`}
         width={44}
         height={44}
         className={cn(
-          'h-11 w-11 object-cover shadow-sm',
-          variant === 'footer' && 'ring-2 ring-white/30'
+          'h-11 w-11 shrink-0 rounded-full object-cover shadow-xs transition-shadow duration-200',
+          variant === 'footer'
+            ? 'ring-2 ring-white/30 group-hover:ring-white/50'
+            : 'ring-1 ring-slate-200 group-hover:ring-slate-300 group-hover:shadow-sm'
         )}
       />
     </button>

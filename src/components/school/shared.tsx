@@ -19,7 +19,10 @@ export function SectionHeading({
   light?: boolean
 }) {
   return (
-    <div className={cn('max-w-2xl', align === 'center' ? 'mx-auto text-center' : 'text-left')}>
+    <div
+      data-aos="fade-up"
+      className={cn('max-w-2xl', align === 'center' ? 'mx-auto text-center' : 'text-left')}
+    >
       {eyebrow && (
         <p
           className={cn(
@@ -73,7 +76,10 @@ export function PageHero({
           }}
         />
       </div>
-      <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
+      <div
+        data-aos="fade-up"
+        className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8"
+      >
         <nav aria-label="Breadcrumb" className="mb-4">
           <ol className="flex items-center gap-1.5 text-sm text-white/70">
             <li>

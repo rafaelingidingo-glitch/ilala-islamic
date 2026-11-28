@@ -1,12 +1,12 @@
 ﻿/**
  * ============================================================================
- *  SITE CONTENT — MZINGA SECONDARY SCHOOL (MZINGA HIGH SCHOOL)
+ *  SITE CONTENT — BLESSEDFIELD SECONDARY SCHOOL
  * ============================================================================
  *  All page content lives here (news, events, staff, departments, streams,
  *  admission steps, fees, FAQs, clubs, facilities, testimonials, gallery).
  *  Replace these arrays with the school's own content — the pages render
  *  whatever is here, so no component code needs to change.
- *  Image URLs below are demo photos; point them at Mzinga's own photos.
+ *  Image URLs below are demo photos; point them at Blessedfield's own photos.
  * ============================================================================
  */
 import type { LucideIcon } from 'lucide-react'
@@ -24,26 +24,26 @@ import {
 } from 'lucide-react'
 
 // ---------------------------------------------------------------------------
-// IMAGES (demo photos — replace with Mzinga's own)
+// IMAGES (High-resolution curated online stock photos from Unsplash)
 // ---------------------------------------------------------------------------
 export const images = {
-  hero: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/hero-blessedfield.jpg',  // Online hero image for faster rendering
-  campusWide: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/campus-wide-blessedfield.jpg',  // Online campus image for faster rendering
-  campus: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/campus-blessedfield.jpg',  // Online main building image for faster rendering
-  classroom: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/classroom-blessedfield.jpg',  // Online classroom image for faster rendering
-  classroomAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/classroom2-blessedfield.jpg',  // Online classroom alt image for faster rendering
-  lab: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/science-lab-blessedfield.jpg',  // Online science lab image for faster rendering
-  labAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/lab-alt-blessedfield.jpg',  // Online lab alt image for faster rendering
-  library: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/library-blessedfield.jpg',  // Online library image for faster rendering
-  libraryAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/library-alt-blessedfield.jpg',  // Online library alt image for faster rendering
-  sports: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/sports-blessedfield.jpg',  // Online sports image for faster rendering
-  sportsAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/sports-alt-blessedfield.jpg',  // Online sports alt image for faster rendering
-  students: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/students-blessedfield.jpg',  // Online students image for faster rendering
-  studentsAlt: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/students2-blessedfield.jpg',  // Online students alt image for faster rendering
-  studentsGroup: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/studentsgroup-blessedfield.jpg',  // Online students group image for faster rendering
-  assembly: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/assembly-blessedfield.jpg',  // Online assembly image for faster rendering
-  building: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/main-building-blessedfield.jpg',  // Online main building image for faster rendering
-  computerLab: 'https://cdn.jsdelivr.net/gh/rafaelingidingo-glitch/ilala-islamic@main/computer-lab-blessedfield.jpg',  // Online computer lab image for faster rendering
+  hero: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80',
+  campusWide: 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=80',
+  campus: 'https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&w=1200&q=80',
+  classroom: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80',
+  classroomAlt: 'https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1200&q=80',
+  lab: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80',
+  labAlt: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=1200&q=80',
+  library: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80',
+  libraryAlt: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1200&q=80',
+  sports: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80',
+  sportsAlt: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=80',
+  students: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80',
+  studentsAlt: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80',
+  studentsGroup: 'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&q=80',
+  assembly: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80',
+  building: 'https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1200&q=80',
+  computerLab: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80',
 }
 
 // ---------------------------------------------------------------------------
@@ -62,9 +62,9 @@ export interface NewsItem {
 export const news: NewsItem[] = [
   {
     id: 'n1',
-    title: 'Mzinga Secondary School Posts Strong 2025 NECTA Results',
+    title: 'Blessedfield Secondary School Announces Form One Admissions 2027',
     excerpt:
-      'Our Form Four candidates posted strong results in the 2025 Certificate of Secondary Education Examination at NECTA Centre S1383 — CSEE 2025 recorded a 100% pass rate, with 56 of 58 candidates passing. This reflects the commitment of our students, teachers and parents.',
+      'Blessedfield Secondary School welcomes students joining Form One in 2027. We welcome both boys and girls from all religious backgrounds to join our peaceful boarding-school environment.',
     date: '2026-02-10',
     category: 'Academics',
     image: images.classroom,
@@ -81,9 +81,9 @@ export const news: NewsItem[] = [
   },
   {
     id: 'n3',
-    title: 'Welcome to Mzinga Schools 2027',
+    title: 'Welcome to Blessedfield Secondary School 2027',
     excerpt:
-      '\u201cA strong foundation today, a brighter future tomorrow. Welcome to Mzinga Schools 2027 — where learning meets care, confidence and excellence.\u201d Applications are now open.',
+      '\u201cA strong foundation today, a brighter future tomorrow. Welcome to Blessedfield Secondary School 2027 — where learning meets care, confidence and excellence.\u201d Applications are now open.',
     date: '2026-09-16',
     category: 'Announcement',
     image: images.campus,
@@ -101,7 +101,7 @@ export const news: NewsItem[] = [
     id: 'n5',
     title: 'Open Day for Prospective Parents',
     excerpt:
-      'Visit the Mzinga campus, meet the teachers and learn about our day and boarding options, O-Level subjects and A-Level Arts combinations (HGL, HKL, HGE, HGK).',
+      'Visit the Blessedfield campus, meet the teachers and learn about our day and boarding options, O-Level subjects and A-Level Arts combinations (HGL, HKL, HGE, HGK).',
     date: '2026-04-10',
     category: 'Admissions',
     image: images.building,
@@ -128,7 +128,7 @@ export const events: EventItem[] = [
     title: 'CSEE Mock Examinations (Form 4)',
     description:
       'Form 4 candidates sit mock examinations in preparation for the NECTA Certificate of Secondary Education Examination.',
-    location: 'Examination Hall, Mzinga Campus',
+    location: 'Examination Hall, Blessedfield Campus',
     time: '8:00 AM – 4:00 PM',
     category: 'Examinations',
     published: true,
@@ -161,7 +161,7 @@ export const events: EventItem[] = [
     title: 'Open Day for Prospective Parents',
     description:
       'Visit the campus, meet the teachers and learn about day and boarding options.',
-    location: 'Admissions Office, Mzinga Ward',
+    location: 'Admissions Office, Blessedfield Ward',
     time: '9:00 AM – 3:00 PM',
     category: 'Admissions',
     published: true,
@@ -190,7 +190,7 @@ export interface StaffMember {
 }
 
 export const staff: StaffMember[] = [
-  { name: 'Mr. Juma Mzinga', role: 'Head of School', department: 'Administration', initials: 'JM' },
+  { name: 'Mwalimu Mkuu', role: 'Head of School', department: 'Administration', initials: 'MM' },
   { name: 'Ms. Rehema Omari', role: 'Deputy Head Academics', department: 'Administration', initials: 'RO' },
   { name: 'Mr. Salim Nassor', role: 'Head of Languages', department: 'Languages', initials: 'SN' },
   { name: 'Ms. Zainab Ali', role: 'Head of Humanities', department: 'Humanities', initials: 'ZA' },
@@ -507,44 +507,44 @@ export interface Facility {
 export const facilities: Facility[] = [
   {
     id: 'labs',
-    name: 'Peaceful Learning Environment',
-    description: 'A calm and supportive environment that allows students to concentrate on their studies.',
+    name: 'Modern Science Laboratories',
+    description: 'Fully equipped Physics, Chemistry and Biology laboratories supporting hands-on practical experiments and research.',
     image: images.lab,
   },
   {
     id: 'computer',
-    name: 'Boarding Facilities',
-    description: 'A boarding-school environment designed to support students\' learning and daily development.',
+    name: 'ICT & Computer Laboratory',
+    description: 'High-speed internet workstations with modern software for digital literacy, programming, and online research.',
     image: images.computerLab,
   },
   {
     id: 'library',
-    name: 'Inclusive Education',
-    description: 'We welcome boys and girls from all religious backgrounds.',
+    name: 'Academic Resource Library',
+    description: 'Over 10,000 reference books, journals, quiet reading halls, and individual study stations.',
     image: images.library,
   },
   {
     id: 'boarding',
-    name: 'Boarding Facilities',
-    description: 'A boarding-school environment designed to support students\' learning and daily development.',
-    image: images.students,
+    name: 'Modern Boarding Facilities',
+    description: 'Secure, comfortable dormitories with resident house parents, study desks, and full healthcare support.',
+    image: images.studentsAlt,
   },
   {
     id: 'sports',
-    name: 'Academic Development',
-    description: 'Encouraging students to unlock their potential and work towards academic success.',
+    name: 'Sports Ground & Athletics Field',
+    description: 'Full-size football pitch, volleyball courts, and running track promoting athletic development and teamwork.',
     image: images.sports,
   },
   {
     id: 'clinic',
-    name: 'Discipline and Personal Growth',
-    description: 'Supporting students in developing responsibility, confidence, and positive values.',
+    name: 'Health & Wellness Bay',
+    description: 'Dedicated first-aid and sick bay staffed by a qualified nurse for prompt medical attention and health checks.',
     image: images.labAlt,
   },
   {
     id: 'classrooms',
-    name: 'Supportive School Community',
-    description: 'A school environment where students are encouraged to grow and succeed together.',
+    name: 'Spacious Classrooms',
+    description: 'Well-ventilated classrooms with ergonomic desks, teaching aids, and optimal student-to-teacher ratios.',
     image: images.classroom,
   },
 ]

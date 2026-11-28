@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { schoolConfig } from "@/config/school-config";
+import { AosInit } from "@/components/school/aos-init";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,19 +16,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mzinga Secondary School — Knowledge • Care • Excellence",
-  description:
-    "Official website of Mzinga Secondary School (Mzinga High School) — a private co-educational day and boarding school in Mzinga Ward, Ilala Municipal Council, Dar es Salaam, Tanzania. NECTA Centre S1383. O-Level (Form 1–4) and A-Level Arts (HGL, HKL, HGE, HGK). Admissions open.",
+  title: `${schoolConfig.identity.name} — ${schoolConfig.identity.motto}`,
+  description: schoolConfig.identity.description,
   keywords: [
-    "Mzinga Secondary School",
-    "Mzinga High School",
-    "NECTA S1383",
-    "secondary school Dar es Salaam",
-    "Mzinga Ward Ilala",
+    schoolConfig.identity.name,
+    schoolConfig.identity.shortName,
+    "secondary school Tanzania",
+    "Bagamoyo secondary school",
     "admissions",
     "O-Level",
     "A-Level",
-    "HGL HKL HGE HGK",
     "co-educational boarding school Tanzania",
   ],
   icons: {
@@ -34,10 +33,9 @@ export const metadata: Metadata = {
     apple: "/logo.jpg",
   },
   openGraph: {
-    title: "Mzinga Secondary School",
-    description:
-      "A strong foundation today, a brighter future tomorrow — quality O-Level and A-Level (Arts) education in Mzinga Ward, Ilala, Dar es Salaam.",
-    siteName: "Mzinga Secondary School",
+    title: schoolConfig.identity.name,
+    description: schoolConfig.identity.tagline,
+    siteName: schoolConfig.identity.name,
     type: "website",
   },
 };
@@ -52,6 +50,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
       >
+        <AosInit />
         {children}
         <Toaster />
       </body>

@@ -64,7 +64,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
 
       {/* ONLINE APPLICATION BANNER */}
       <section aria-labelledby="online-apply" className="relative z-10 -mt-8 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-5xl" data-aos="fade-up">
           <div
             className="overflow-hidden rounded-2xl bg-white p-6 shadow-xl ring-1 ring-black/5 sm:p-8"
           >
@@ -147,7 +147,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {admissionSteps.map((step) => (
-              <div key={step.step} className="relative">
+              <div key={step.step} className="relative" data-aos="fade-up" data-aos-delay={step.step * 100}>
                 <Card className="h-full border-0 shadow-md transition-all hover:-translate-y-1 hover:shadow-xl">
                   <CardContent className="p-6">
                     <span
@@ -185,7 +185,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
             description="Gather these documents before starting your application — it makes the process faster for everyone."
           />
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            <Card className="border-0 shadow-md">
+            <Card className="border-0 shadow-md" data-aos="fade-up" data-aos-delay="100">
               <CardContent className="p-8">
                 <div className="flex items-center gap-3">
                   <span
@@ -210,7 +210,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
                 </ul>
               </CardContent>
             </Card>
-            <Card className="border-0 shadow-md">
+            <Card className="border-0 shadow-md" data-aos="fade-up" data-aos-delay="200">
               <CardContent className="p-8">
                 <div className="flex items-center gap-3">
                   <span
@@ -247,7 +247,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
             title="Transparent fees, per academic year"
             description="Fees cover tuition, internal examinations and core learning materials. Payment plans in up to three instalments are available."
           />
-          <Card className="mt-12 overflow-hidden border shadow-md">
+          <Card className="mt-12 overflow-hidden border shadow-md" data-aos="fade-up">
             <CardContent className="p-0">
               <Table>
                 <TableHeader>
@@ -289,7 +289,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
             title="Frequently asked questions"
             description="Can't find your answer here? Our admissions office replies within one working day."
           />
-          <div className="mt-10">
+          <div className="mt-10" data-aos="fade-up">
             <Accordion type="single" collapsible className="space-y-3">
               {faqs.map((faq, i) => (
                 <AccordionItem
@@ -314,7 +314,7 @@ export function AdmissionsPage({ onNavigate }: AdmissionsPageProps) {
               ))}
             </Accordion>
           </div>
-          <div className="mt-10 rounded-2xl p-8 text-center" style={{ backgroundColor: theme.navy }}>
+          <div className="mt-10 rounded-2xl p-8 text-center" style={{ backgroundColor: theme.navy }} data-aos="zoom-in">
             <h3 className="text-xl font-bold text-white">Still have questions?</h3>
             <p className="mt-2 text-sm text-white/75">
               Talk to our admissions officer, Mrs. Rehema Saleh — she&apos;ll be happy to help.

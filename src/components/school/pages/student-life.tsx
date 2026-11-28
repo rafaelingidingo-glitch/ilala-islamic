@@ -32,9 +32,11 @@ export function StudentLifePage({ onNavigate }: StudentLifePageProps) {
             description="Each student joins at least one club per term. Clubs meet every Wednesday afternoon and are led by teachers with real passion for the activity."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {clubs.map((club) => (
+            {clubs.map((club, idx) => (
               <Card
                 key={club.id}
+                data-aos="fade-up"
+                data-aos-delay={(idx % 4) * 80}
                 className="border-0 shadow-md transition-all hover:-translate-y-1 hover:shadow-xl"
               >
                 <CardContent className="p-6">
@@ -56,7 +58,7 @@ export function StudentLifePage({ onNavigate }: StudentLifePageProps) {
       {/* SPORTS */}
       <section className="py-20" style={{ backgroundColor: theme.tint }}>
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-          <div className="order-2 lg:order-1">
+          <div className="order-2 lg:order-1" data-aos="fade-right" data-aos-duration="900">
             <SectionHeading
               align="left"
               eyebrow="Sports & Athletics"
@@ -96,7 +98,7 @@ export function StudentLifePage({ onNavigate }: StudentLifePageProps) {
               </div>
             </div>
           </div>
-          <div className="order-1 lg:order-2">
+          <div className="order-1 lg:order-2" data-aos="fade-left" data-aos-duration="900">
             <div className="overflow-hidden rounded-2xl shadow-xl">
               <img
                 src={images.sports}
@@ -111,7 +113,7 @@ export function StudentLifePage({ onNavigate }: StudentLifePageProps) {
       {/* BOARDING LIFE */}
       <section className="py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-          <div>
+          <div data-aos="fade-right" data-aos-duration="900">
             <div className="overflow-hidden rounded-2xl shadow-xl">
               <img
                 src={images.studentsAlt}
@@ -120,7 +122,7 @@ export function StudentLifePage({ onNavigate }: StudentLifePageProps) {
               />
             </div>
           </div>
-          <div>
+          <div data-aos="fade-left" data-aos-duration="900">
             <SectionHeading
               align="left"
               eyebrow="Boarding Life"
@@ -162,9 +164,11 @@ export function StudentLifePage({ onNavigate }: StudentLifePageProps) {
             title="What our community says"
           />
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
-            {testimonials.map((t) => (
+            {testimonials.map((t, idx) => (
               <div
                 key={t.name}
+                data-aos="zoom-in"
+                data-aos-delay={idx * 120}
                 className="rounded-2xl p-6"
                 style={{ backgroundColor: 'rgba(255,255,255,0.07)' }}
               >

@@ -55,25 +55,23 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
       {/* OUR STORY */}
       <section className="py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-          <div>
+          <div data-aos="fade-right" data-aos-duration="900">
             <SectionHeading
               align="left"
               eyebrow="Our Story"
-              title="Built on 28 years of steady excellence"
+              title="Built on steady excellence"
             />
             <div className="mt-5 space-y-4 leading-relaxed text-slate-600">
               <p>
-                {identity.name} opened its gates in {identity.established} with just three
-                classrooms, twelve teachers and 96 students. The founders — a group of educators
-                and community leaders — shared one conviction: that disciplined, caring teaching
+                {identity.name} opened its gates in {identity.established} with dedicated educators
+                and community leaders who shared one conviction: that disciplined, caring teaching
                 transforms lives.
               </p>
               <p>
-                Today the school serves over 1,250 students across O-Level and A-Level streams,
-                with day and boarding options, modern laboratories and a teaching team of 62.
+                Today the school serves students across O-Level and A-Level streams,
+                with day and boarding options, modern laboratories and a qualified teaching team.
                 Yet our founding conviction has not changed. Classes remain small enough for
-                every student to be known, and progress is reported to parents every single
-                month.
+                every student to be known, and progress is reported to parents regularly.
               </p>
               <p>
                 Our alumni now study at universities across Tanzania and beyond, and work in
@@ -82,7 +80,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
               </p>
             </div>
           </div>
-          <div className="overflow-hidden rounded-2xl shadow-xl">
+          <div className="overflow-hidden rounded-2xl shadow-xl" data-aos="fade-left" data-aos-duration="900">
             <img
               src={images.campus}
               alt="The school's main building and courtyard"
@@ -100,7 +98,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
             title="Mission, vision & core values"
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2">
-            <Card className="border-0 shadow-md">
+            <Card className="border-0 shadow-md" data-aos="fade-up" data-aos-delay="100">
               <CardContent className="p-8">
                 <span
                   className="flex h-12 w-12 items-center justify-center rounded-xl text-white"
@@ -116,7 +114,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
                 </p>
               </CardContent>
             </Card>
-            <Card className="border-0 shadow-md">
+            <Card className="border-0 shadow-md" data-aos="fade-up" data-aos-delay="200">
               <CardContent className="p-8">
                 <span
                   className="flex h-12 w-12 items-center justify-center rounded-xl text-white"
@@ -133,9 +131,11 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
             </Card>
           </div>
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {values.map((v) => (
+            {values.map((v, idx) => (
               <Card
                 key={v.title}
+                data-aos="fade-up"
+                data-aos-delay={idx * 100}
                 className="border-0 shadow-md transition-all hover:-translate-y-1"
               >
                 <CardContent className="p-6">
@@ -156,7 +156,7 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
       {/* HEAD OF SCHOOL WELCOME */}
       <section className="py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <Card className="border-0 shadow-lg">
+          <Card className="border-0 shadow-lg" data-aos="zoom-in">
             <CardContent className="grid gap-8 p-8 sm:p-10 md:grid-cols-[auto_1fr] md:items-start">
               <div className="flex flex-col items-center gap-3">
                 <span
@@ -166,10 +166,10 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
                   }}
                   aria-hidden="true"
                 >
-                  GM
+                  MM
                 </span>
                 <div className="text-center">
-                  <p className="text-sm font-bold text-slate-900">Dr. Grace Mwakalinga</p>
+                  <p className="text-sm font-bold text-slate-900">Mwalimu Mkuu</p>
                   <p className="text-xs text-slate-500">Head of School</p>
                 </div>
               </div>
@@ -184,9 +184,8 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
                   <p>
                     “Choosing a secondary school is one of the most important decisions a family
                     makes. At {identity.shortName}, we take that trust seriously. Our teachers
-                    combine subject mastery with genuine care, and our results — a 96% national
-                    exam pass rate — reflect a culture where effort is honoured and support is
-                    always near.”
+                    combine subject mastery with genuine care, and our results reflect a culture
+                    where effort is honoured and support is always near.”
                   </p>
                   <p>
                     “Whether your child joins us as a day student or in boarding, they will be
@@ -209,9 +208,11 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
             description="Qualified, experienced and genuinely invested in every student's success."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {staffList.map((member) => (
+            {staffList.map((member, idx) => (
               <Card
                 key={member.name}
+                data-aos="fade-up"
+                data-aos-delay={(idx % 4) * 80}
                 className="border-0 text-center shadow-md transition-all hover:-translate-y-1 hover:shadow-xl"
               >
                 <CardContent className="p-6">
@@ -245,8 +246,13 @@ export function AboutPage({ onNavigate }: { onNavigate: (page: PageId) => void }
             description="A green, secure campus purpose-built for learning, sports and boarding life."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {facilities.map((f) => (
-              <Card key={f.id} className="overflow-hidden border-0 pt-0 shadow-md transition-shadow hover:shadow-xl">
+            {facilities.map((f, idx) => (
+              <Card
+                key={f.id}
+                data-aos="fade-up"
+                data-aos-delay={(idx % 3) * 100}
+                className="overflow-hidden border-0 pt-0 shadow-md transition-shadow hover:shadow-xl"
+              >
                 <div className="relative">
                   <img src={f.image} alt={f.name} className="aspect-[16/10] w-full object-cover" />
                 </div>

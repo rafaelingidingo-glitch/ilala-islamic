@@ -23,10 +23,15 @@ export function Footer({ onNavigate }: FooterProps) {
   return (
     <footer className="mt-auto text-white" style={{ backgroundColor: theme.navy }}>
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4" data-aos="fade-up">
           {/* School info */}
           <div className="space-y-4">
-            <Logo variant="footer" onClick={() => onNavigate('home')} />
+            <div className="flex items-center gap-3">
+              <Logo variant="footer" onClick={() => onNavigate('home')} />
+              <span className="text-base font-bold text-white tracking-tight">
+                {identity.name}
+              </span>
+            </div>
             <p className="text-sm leading-relaxed text-white/70">
               {identity.description.split('. ').slice(0, 1).join('. ')}.
             </p>

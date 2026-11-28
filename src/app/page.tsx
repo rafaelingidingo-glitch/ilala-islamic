@@ -12,6 +12,7 @@ import { StudentLifePage } from '@/components/school/pages/student-life'
 import { ContactPage } from '@/components/school/pages/contact'
 import { AdminApp } from '@/components/school/admin/admin-app'
 import { pageLabel, schoolConfig, type PageId } from '@/config/school-config'
+import { refreshAos } from '@/components/school/aos-init'
 
 /**
  * School Website Template — single-page application shell.
@@ -49,6 +50,7 @@ export default function SchoolWebsite() {
       page === 'admin'
         ? `Admin Panel — ${identity.name}`
         : `${pageLabel(page)} — ${identity.name}`
+    refreshAos()
   }, [page, identity.name])
 
   // Theme CSS variables — changing schoolConfig.theme re-colors the whole site.

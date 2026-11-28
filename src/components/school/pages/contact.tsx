@@ -111,9 +111,11 @@ export function ContactPage({ onNavigate }: { onNavigate: (page: PageId) => void
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {infoCards.map((card) => (
+            {infoCards.map((card, idx) => (
               <Card
                 key={card.title}
+                data-aos="fade-up"
+                data-aos-delay={idx * 80}
                 className="border-0 shadow-md transition-all hover:-translate-y-1 hover:shadow-xl"
               >
                 <CardContent className="p-6">
@@ -141,7 +143,7 @@ export function ContactPage({ onNavigate }: { onNavigate: (page: PageId) => void
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-5">
             {/* Form */}
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3" data-aos="fade-right" data-aos-duration="900">
               <SectionHeading
                 align="left"
                 eyebrow="Send a Message"
@@ -242,7 +244,7 @@ export function ContactPage({ onNavigate }: { onNavigate: (page: PageId) => void
             </div>
 
             {/* Map / directions */}
-            <div className="lg:col-span-2">
+            <div className="lg:col-span-2" data-aos="fade-left" data-aos-duration="900">
               <SectionHeading
                 align="left"
                 eyebrow="Find Us"

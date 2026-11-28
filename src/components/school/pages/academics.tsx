@@ -37,7 +37,11 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
               key={stream.id}
               className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14"
             >
-              <div className={i % 2 === 1 ? 'lg:order-2' : ''}>
+              <div
+                className={i % 2 === 1 ? 'lg:order-2' : ''}
+                data-aos={i % 2 === 0 ? 'fade-right' : 'fade-left'}
+                data-aos-duration="900"
+              >
                 <div className="overflow-hidden rounded-2xl shadow-xl">
                   <img
                     src={stream.image}
@@ -46,7 +50,11 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
                   />
                 </div>
               </div>
-              <div className={i % 2 === 1 ? 'lg:order-1' : ''}>
+              <div
+                className={i % 2 === 1 ? 'lg:order-1' : ''}
+                data-aos={i % 2 === 0 ? 'fade-left' : 'fade-right'}
+                data-aos-duration="900"
+              >
                 <span
                   className="inline-block rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white"
                   style={{ backgroundColor: theme.primary }}
@@ -84,9 +92,11 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
             description="Each department is led by a specialist head of department who monitors teaching quality, exam readiness and student progress."
           />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {departments.map((dept) => (
+            {departments.map((dept, idx) => (
               <Card
                 key={dept.id}
+                data-aos="fade-up"
+                data-aos-delay={(idx % 3) * 100}
                 className="border-0 shadow-md transition-all hover:-translate-y-1 hover:shadow-xl"
               >
                 <CardContent className="p-6">
@@ -120,7 +130,7 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-            <div>
+            <div data-aos="fade-right" data-aos-duration="900">
               <SectionHeading
                 align="left"
                 eyebrow="Academic Results"
@@ -138,9 +148,11 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
                   { value: '41%', label: 'Division One at CSEE' },
                   { value: '89%', label: 'ACSEE pass rate (2025)' },
                   { value: '312', label: 'University admissions since 2020' },
-                ].map((r) => (
+                ].map((r, idx) => (
                   <div
                     key={r.label}
+                    data-aos="zoom-in"
+                    data-aos-delay={idx * 80}
                     className="rounded-2xl border bg-white p-5 shadow-sm"
                   >
                     <p className="text-2xl font-extrabold sm:text-3xl" style={{ color: theme.primary }}>
@@ -151,7 +163,7 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
                 ))}
               </div>
             </div>
-            <div className="overflow-hidden rounded-2xl shadow-xl">
+            <div className="overflow-hidden rounded-2xl shadow-xl" data-aos="fade-left" data-aos-duration="900">
               <img
                 src={images.labAlt}
                 alt="Students during a science practical lesson"
@@ -189,8 +201,13 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
                 description:
                   'Form 5–6 students receive one-on-one guidance on subject combinations, university applications and career paths.',
               },
-            ].map((s) => (
-              <Card key={s.title} className="border-0 shadow-md transition-shadow hover:shadow-xl">
+            ].map((s, idx) => (
+              <Card
+                key={s.title}
+                data-aos="fade-up"
+                data-aos-delay={idx * 120}
+                className="border-0 shadow-md transition-shadow hover:shadow-xl"
+              >
                 <CardContent className="p-6">
                   <span
                     className="flex h-12 w-12 items-center justify-center rounded-xl text-white"
@@ -204,7 +221,7 @@ export function AcademicsPage({ onNavigate }: AcademicsPageProps) {
               </Card>
             ))}
           </div>
-          <div className="mt-10 text-center">
+          <div className="mt-10 text-center" data-aos="zoom-in">
             <Button
               size="lg"
               onClick={() => onNavigate('admissions')}

@@ -40,74 +40,104 @@ export function HomePage({ onNavigate }: HomePageProps) {
   return (
     <div>
       {/* ============ HERO ============ */}
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src={images.hero}
-            alt={`${identity.name} campus with students in the courtyard`}
-            className="h-full w-full object-cover"
-          />
-          <div
-            className="absolute inset-0"
-            style={{
-              background: `linear-gradient(100deg, ${theme.navy}f0 0%, ${theme.navy}c4 40%, ${theme.primary}66 100%)`,
-            }}
-          />
-        </div>
+      <section
+        className="relative overflow-hidden"
+        style={{ backgroundColor: theme.navy }}
+      >
+        {/* Subtle, refined background atmosphere — calm, prestigious aesthetic */}
+        <div
+          className="pointer-events-none absolute inset-0 opacity-25"
+          style={{
+            backgroundImage: `radial-gradient(circle at 75% 30%, ${theme.primary} 0%, transparent 65%)`,
+          }}
+          aria-hidden="true"
+        />
 
-        <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-36">
-          <div className="max-w-2xl">
-            <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              BUILDING BRIGHT FUTURES THROUGH QUALITY EDUCATION.
-            </h1>
-            <p className="mt-6 text-lg leading-relaxed text-white/85 sm:text-xl">
-              "Welcome to Blessedfield Secondary School — a co-educational boarding school dedicated to nurturing students\' academic excellence, discipline, confidence, and personal development."
-            </p>
-            <p className="text-2xl font-bold text-white tracking-tight">TSh 3,000,000 / YEAR</p>
-            <ul className="mt-4 text-sm text-white/75">
-              <li>School fees are paid in FOUR instalments.</li>
-              <li>School uniforms are INCLUDED in the stated school fees.</li>
-            </ul>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button
-                size="lg"
-                onClick={() => onNavigate('admissions')}
-                className="h-12 px-7 text-[15px] font-semibold text-white shadow-lg transition-all hover:scale-[1.03]"
-                style={{ backgroundColor: theme.primary }}
+        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8 lg:py-28">
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+            
+            {/* Editorial Content Column */}
+            <div className="lg:col-span-7">
+              {/* Refined School Eyebrow */}
+              <p
+                data-aos="fade-up"
+                className="text-xs font-semibold uppercase tracking-[0.25em] text-white/60 sm:text-sm"
               >
-                Apply for Admission
-                <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                onClick={() => onNavigate('about')}
-                className="h-12 bg-white/10 px-7 text-[15px] font-semibold text-white backdrop-blur hover:bg-white/20 hover:text-white"
+                {identity.name}
+              </p>
+
+              {/* Commanding Headline */}
+              <h1
+                data-aos="fade-up"
+                data-aos-delay="75"
+                className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.12]"
               >
-                Discover Our School
-              </Button>
+                Building Bright Futures Through Quality Education.
+              </h1>
+
+              {/* Purposeful Narrative / Identity Statement */}
+              <p
+                data-aos="fade-up"
+                data-aos-delay="150"
+                className="mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg sm:leading-relaxed"
+              >
+                Welcome to Blessedfield Secondary School — a co-educational boarding school
+                dedicated to nurturing students&apos; academic excellence, discipline, confidence,
+                and personal development.
+              </p>
+
+              {/* Exactly Two Intentional CTA Buttons */}
+              <div
+                data-aos="fade-up"
+                data-aos-delay="225"
+                className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center"
+              >
+                <Button
+                  size="lg"
+                  onClick={() => onNavigate('admissions')}
+                  className="h-12 rounded-xl px-7 text-sm font-semibold text-white shadow-lg transition-all duration-200 hover:scale-[1.02] active:scale-[0.99]"
+                  style={{ backgroundColor: theme.primary }}
+                >
+                  Apply for Admission
+                  <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                </Button>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  onClick={() => onNavigate('about')}
+                  className="h-12 rounded-xl border-white/30 bg-transparent px-7 text-sm font-semibold text-white transition-all duration-200 hover:bg-white/10 hover:text-white"
+                >
+                  Explore Our School
+                </Button>
+              </div>
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/75">
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4" aria-hidden="true" /> Day & Boarding
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4" aria-hidden="true" /> 96% Pass Rate
-              </span>
-              <span className="flex items-center gap-1.5">
-                <MapPin className="h-4 w-4" aria-hidden="true" /> {contact.city.split(',')[0]}
-              </span>
+
+            {/* Editorial Imagery Column */}
+            <div
+              className="lg:col-span-5"
+              data-aos="fade-left"
+              data-aos-delay="150"
+              data-aos-duration="800"
+            >
+              <div className="relative mx-auto max-w-lg lg:max-w-none">
+                <div className="overflow-hidden rounded-2xl shadow-2xl ring-1 ring-white/15">
+                  <img
+                    src={images.hero}
+                    alt={`${identity.name} students collaborating on campus`}
+                    className="aspect-[4/3] w-full object-cover object-center transition-transform duration-700 hover:scale-[1.02]"
+                  />
+                </div>
+              </div>
             </div>
+
           </div>
         </div>
       </section>
 
-      
-
       {/* ============ WELCOME ============ */}
       <section className="py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-          <div className="relative">
+          <div className="relative" data-aos="fade-right" data-aos-duration="900">
             <div className="overflow-hidden rounded-2xl shadow-xl">
               <img
                 src={images.students}
@@ -125,14 +155,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </p>
             </div>
           </div>
-          <div>
+          <div data-aos="fade-left" data-aos-duration="900">
             <SectionHeading
               align="left"
-              eyebrow="Why Mzinga High"
+              eyebrow={`Why ${identity.shortName}`}
               title="A school where every student is known, challenged and supported"
             />
             <p className="mt-5 leading-relaxed text-slate-600">
-              For more than 25 years, {identity.name} has offered a warm, disciplined
+              Since its founding in {identity.established}, {identity.name} has offered a warm, disciplined
               environment where strong academics go hand in hand with character formation. Our
               teachers know every student by name, track their progress monthly, and work in
               genuine partnership with parents.
@@ -176,9 +206,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
             description="From the four-year O-Level foundation to focused A-Level subject combinations, every programme is built around the national curriculum and university readiness."
           />
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
-            {streams.map((stream) => (
+            {streams.map((stream, idx) => (
               <Card
                 key={stream.id}
+                data-aos="fade-up"
+                data-aos-delay={idx * 150}
                 className="overflow-hidden border-0 pt-0 shadow-md transition-shadow hover:shadow-xl"
               >
                 <div className="relative">
@@ -239,6 +271,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 {latestNews.map((item, idx) => (
                   <Card
                     key={item.id}
+                    data-aos="fade-up"
+                    data-aos-delay={idx * 120}
                     className={
                       idx === 0
                         ? 'overflow-hidden border-0 pt-0 shadow-md transition-shadow hover:shadow-xl sm:col-span-2'
@@ -292,9 +326,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
             <div>
               <SectionHeading align="left" eyebrow="Upcoming Events" title="Mark your calendar" />
               <div className="mt-8 space-y-4">
-                {upcomingEvents.map((event) => (
+                {upcomingEvents.map((event, idx) => (
                   <div
                     key={event.id}
+                    data-aos="fade-left"
+                    data-aos-delay={idx * 100}
                     className="flex gap-4 rounded-2xl border bg-white p-4 shadow-sm transition-shadow hover:shadow-md"
                   >
                     <div
@@ -343,15 +379,19 @@ export function HomePage({ onNavigate }: HomePageProps) {
             description="Real voices from the people who make our school what it is."
           />
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
-            {testimonials.map((t) => (
-              <Card key={t.name} className="border-0 shadow-md transition-shadow hover:shadow-xl">
+            {testimonials.map((t, idx) => (
+              <Card
+                key={t.name}
+                data-aos="zoom-in"
+                data-aos-delay={idx * 150}
+                className="border-0 shadow-md transition-shadow hover:shadow-xl"
+              >
                 <CardContent className="p-6">
                   <div className="flex gap-1" aria-label="5 out of 5 stars">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <svg
                         key={i}
-                        className="h-4 w-4"
-                        style={{ color: theme.primary }}
+                        className="h-4 w-4 text-amber-400"
                         fill="currentColor"
                         viewBox="0 0 20 20"
                         aria-hidden="true"
@@ -394,7 +434,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         />
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center justify-between gap-8 text-center lg:flex-row lg:text-left">
-            <div className="max-w-2xl">
+            <div className="max-w-2xl" data-aos="fade-right">
               <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
                 Ready to join {identity.shortName}?
               </h2>
@@ -403,7 +443,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 teachers, and see why families choose us year after year.
               </p>
             </div>
-            <div className="flex flex-wrap justify-center gap-3">
+            <div className="flex flex-wrap justify-center gap-3" data-aos="fade-left">
               <Button
                 size="lg"
                 onClick={() => onNavigate('admissions')}
@@ -422,7 +462,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </Button>
             </div>
           </div>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-t border-white/10 pt-8 text-sm text-white/70 lg:justify-between">
+          <div data-aos="fade-up" className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-t border-white/10 pt-8 text-sm text-white/70 lg:justify-between">
             <span className="flex items-center gap-2">
               <BookOpen className="h-4 w-4" aria-hidden="true" /> O-Level & A-Level streams
             </span>

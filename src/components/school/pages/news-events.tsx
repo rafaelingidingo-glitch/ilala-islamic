@@ -86,6 +86,7 @@ export function NewsPage({ onNavigate }: { onNavigate: (page: PageId) => void })
           {featured && (
             <button
               type="button"
+              data-aos="fade-up"
               onClick={() => setOpenArticle(featured)}
               className="mt-8 block w-full cursor-pointer text-left focus-visible:outline-none"
               aria-label={`Read article: ${featured.title}`}
@@ -124,10 +125,12 @@ export function NewsPage({ onNavigate }: { onNavigate: (page: PageId) => void })
 
           {/* News grid */}
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {restNews.map((item) => (
+            {restNews.map((item, idx) => (
               <button
                 key={item.id}
                 type="button"
+                data-aos="fade-up"
+                data-aos-delay={(idx % 3) * 100}
                 onClick={() => setOpenArticle(item)}
                 className="block cursor-pointer text-left focus-visible:outline-none"
                 aria-label={`Read article: ${item.title}`}
@@ -167,9 +170,11 @@ export function NewsPage({ onNavigate }: { onNavigate: (page: PageId) => void })
             description="All events take place on the main campus unless stated otherwise. Parents and guardians are welcome at events marked public."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {eventsData.map((event) => (
+            {eventsData.map((event, idx) => (
               <div
                 key={event.id}
+                data-aos="fade-up"
+                data-aos-delay={(idx % 2) * 100}
                 className="flex gap-5 rounded-2xl border bg-white p-5 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div
@@ -222,6 +227,8 @@ export function NewsPage({ onNavigate }: { onNavigate: (page: PageId) => void })
             {gallery.map((photo, i) => (
               <figure
                 key={photo.src}
+                data-aos="zoom-in"
+                data-aos-delay={(i % 4) * 80}
                 className={`group relative overflow-hidden rounded-xl shadow-sm ${
                   i === 0 ? 'col-span-2 row-span-2' : ''
                 }`}
